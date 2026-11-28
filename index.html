@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이나군 · Live2D 일러스트 커미션</title>
+<meta name="description" content="Live2D 버츄얼 일러스트(파츠 분리 PSD) 커미션 — 반신·전신, 캐릭터 디자인, 설정 시트.">
+<meta property="og:title" content="이나군 · Live2D 일러스트 커미션">
+<meta property="og:description" content="Live2D 버츄얼 일러스트(파츠 분리 PSD) 커미션 — 반신·전신, 캐릭터 디자인, 설정 시트.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body id="top">
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-head">
+  <div class="wrap head-in">
+    <!-- 언어 선택: 상단 바 좌측 -->
+    <div class="lang" role="group" aria-label="Language / 언어">
+      <button type="button" data-lang="ko" aria-pressed="true" lang="ko">한국어</button>
+      <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">ENGLISH</button>
+    </div>
+    <a class="brand" href="#top">
+      <img src="./assets/17958085100_Re.jpg" alt="이나군 날개 로고" data-i18n-alt="logo_alt">
+      <span class="brand-name" data-i18n="brand">이나군</span>
+    </a>
+    <nav class="nav">
+      <a href="#pf" data-i18n="nav_pf">포트폴리오</a>
+      <a href="#price" data-i18n="nav_price">가격</a>
+      <a href="#apply" data-i18n="nav_apply">신청서</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="hband"></div>
+  <div class="wrap hinner">
+    <div class="hrow">
+      <div class="txt">
+        <p class="eyebrow">INAGUN · LIVE2D ILLUSTRATION</p>
+        <h1 data-i18n-html="hero_h1">안녕하세요!<br>일러스트레이터 <span class="mark">이나군</span>입니다.</h1>
+        <p class="hero-desc" data-i18n-html="hero_desc">Live2D 버츄얼 일러스트(리깅 미포함 · 파츠 분리 PSD 단품)를 작업하고 있습니다.<br>반신·전신, 캐릭터 디자인 및 설정 시트까지 편하게 상담 가능합니다.<br><b>{slot}</b></p>
+      </div>
+      <!-- 로고: 새 로고가 나오면 assets/ 폴더에 넣고 아래 src만 바꾸면 됩니다 -->
+      <div class="logo">
+        <img src="./assets/17958085100_Re.jpg" alt="이나군 날개 로고" data-i18n-alt="logo_alt">
+      </div>
+    </div>
+
+    <div class="badges">
+      <span class="pill pill--line" data-i18n="badge1">리깅 미포함 · PSD 단품</span>
+      <span class="pill pill--cream" data-i18n="badge2">반신 · 전신 · 디자인 시트</span>
+      <span class="pill pill--blue" data-i18n="badge3">{m}월 {n}자리 모집중</span>
+    </div>
+    <p class="hnote" data-i18n="hero_note">※ 슬롯 마감 또는 상시 전환 시 금액이 인상될 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- ============================ 01 PORTFOLIO ============================ -->
+<section class="sec" id="pf">
+  <div class="wrap">
+    <div class="shead">
+      <span class="num">01.</span>
+      <h2 class="stitle"><span data-i18n="sec1_title">포트폴리오</span>
+        <svg class="uline" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M4 11.4C23 4.8 51 2.2 77 3.3c17 .7 30 2.7 39 4.5" fill="none" stroke="#2B75B8" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".95"/>
+          <path d="M9 13.2C29 7.8 58 5.9 84 6.7c11 .4 21 1.2 27 1" fill="none" stroke="#F3DC7C" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </h2>
+      <span class="en" data-i18n="sec1_en">PORTFOLIO</span>
+    </div>
+
+    <p class="lead" data-i18n="pf_lead">그동안 작업한 버츄얼 일러스트입니다. 옆으로 넘겨 보실 수 있습니다.</p>
+
+    <div class="pf">
+      <div class="pf-vp">
+        <div class="pf-track" id="pf-track">
+
+          <!-- 포스터 1 -->
+          <div class="pf-slide">
+            <div class="poster">
+              <span class="badge" data-i18n="pf_badge">판매모델</span>
+              <img src="./assets/17958085230_Re.jpg" alt="Silver_fox 포스터" data-i18n-alt="pf1_alt" width="1587" height="2245">
+            </div>
+            <div class="pf-cap">
+              <b data-i18n="pf1_title">Silver_fox · 여우 수인 남캐</b>
+              <span data-i18n="pf1_desc">파츠 분리 일러스트 · 전신</span>
+            </div>
+          </div>
+
+          <!-- 포스터 2 : 추가 예정 -->
+          <div class="pf-slide">
+            <div class="soon">
+              <i>NEXT WORKS</i>
+              <b>COMING SOON</b>
+              <s></s>
+              <span data-i18n="pf_coming">추가 작업물 업데이트 예정입니다</span>
+            </div>
+            <div class="pf-cap">
+              <b data-i18n="pf2_title">추가 예정</b>
+              <span data-i18n="pf2_desc">새 모델 및 커미션 샘플 업데이트 예정</span>
+            </div>
+          </div>
+
+          <!-- 포스터 3 : 추가 예정 -->
+          <div class="pf-slide">
+            <div class="soon">
+              <i>NEXT WORKS</i>
+              <b>COMING SOON</b>
+              <s></s>
+              <span data-i18n="pf_coming">추가 작업물 업데이트 예정입니다</span>
+            </div>
+            <div class="pf-cap">
+              <b data-i18n="pf2_title">추가 예정</b>
+              <span data-i18n="pf2_desc">새 모델 및 커미션 샘플 업데이트 예정</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="pf-nav">
+          <div class="dots" id="pf-dots" role="tablist" aria-label="포스터 선택"></div>
+          <span class="count"><b id="pf-now">1</b> / <span id="pf-total">3</span></span>
+          <div class="arrows">
+            <button class="pf-arrow pf-prev" type="button" id="pf-prev" disabled data-i18n-aria="pf_prev" aria-label="이전 포스터">‹</button>
+            <button class="pf-arrow pf-next" type="button" id="pf-next" data-i18n-aria="pf_next" aria-label="다음 포스터">›</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 리깅 쇼케이스 영상 : 포스터 바로 아래 임베드 -->
+      <div class="ytbox">
+        <div class="yt-head">
+          <span class="ykey">LIVE2D RIGGING SHOWCASE <em>▶ YouTube</em></span>
+          <p class="ytitle" data-i18n="yt_title">Silver_fox 리깅 쇼케이스</p>
+          <p class="ysub" data-i18n="yt_sub">파츠 분리 일러스트가 리깅을 거쳐 실제로 움직이는 모습을 페이지에서 바로 확인하실 수 있습니다.</p>
+        </div>
+        <div class="yt-frame">
+          <iframe
+            src="https://www.youtube.com/embed/iT_byTuiJP0"
+            title="Silver_fox Live2D 리깅 쇼케이스"
+            data-i18n-title="yt_title_attr"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <p class="yt-credit" data-i18n="yt_credit">Silver_fox · Illustration by 이나군</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 02 ABOUT ============================ -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="shead">
+      <span class="num">02.</span>
+      <h2 class="stitle"><span data-i18n="sec2_title">작가 소개</span>
+        <svg class="uline" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M4 11.4C23 4.8 51 2.2 77 3.3c17 .7 30 2.7 39 4.5" fill="none" stroke="#2B75B8" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".95"/>
+          <path d="M9 13.2C29 7.8 58 5.9 84 6.7c11 .4 21 1.2 27 1" fill="none" stroke="#F3DC7C" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </h2>
+      <span class="en" data-i18n="sec2_en">ARTIST</span>
+    </div>
+
+    <p class="about-p" data-i18n-html="about_p">안녕하세요! 일러스트레이터 <b>이나군</b>입니다.<br>미청년 버츄얼 캐릭터를 주력으로 작업하고 있으며,<br>미소년·미소녀 등 다양한 분위기의 버츄얼 캐릭터도 폭넓게 작업 가능합니다.<br>원하시는 방향에 맞춰 세세하게 상담 도와드리고 있으니, 궁금한 점이 있다면 언제든 편하게 문의해 주세요!</p>
+
+    <div class="specs">
+      <div><b>350<em>dpi</em></b><span data-i18n="spec1_l">납품 PSD 해상도</span></div>
+      <div><b>6,000<em>px↑</em></b><span data-i18n="spec2_l">세로 최소 크기</span></div>
+      <div><b>2~3<em data-i18n="spec3_u">회</em></b><span data-i18n="spec3_l">무료 수정 · 최대 70일</span></div>
+    </div>
+
+    <dl class="rows">
+      <div class="row"><dt data-i18n="about_k1">주력</dt><dd data-i18n="about_v1">미청년 버츄얼 캐릭터</dd></div>
+      <div class="row"><dt data-i18n="about_k2">작업 가능</dt><dd data-i18n="about_v2">미소년 · 미소녀 · 수인 등 다양한 분위기</dd></div>
+      <div class="row"><dt data-i18n="about_k3">상담</dt><dd data-i18n="about_v3">원하시는 방향에 맞춘 세부 상담</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================ 03 GUIDE ============================ -->
+<section class="sec" id="guide">
+  <div class="wrap">
+    <div class="shead">
+      <span class="num">03.</span>
+      <h2 class="stitle"><span data-i18n="sec3_title">작업 안내</span>
+        <svg class="uline" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M4 11.4C23 4.8 51 2.2 77 3.3c17 .7 30 2.7 39 4.5" fill="none" stroke="#2B75B8" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".95"/>
+          <path d="M9 13.2C29 7.8 58 5.9 84 6.7c11 .4 21 1.2 27 1" fill="none" stroke="#F3DC7C" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </h2>
+      <span class="en" data-i18n="sec3_en">GUIDE</span>
+    </div>
+
+    <div class="acc">
+      <details open>
+        <summary><span class="k">01</span><span class="acc-t" data-i18n="acc1">기본 안내</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body">
+          <dl class="rows">
+            <div class="row"><dt data-i18n="g_k1">작업 기간</dt><dd data-i18n-html="g_v1">입금 확인 후 <b>30일 ~ 최대 70일</b> <span class="dim">(옵션 및 작업량에 따라 변동)</span></dd></div>
+            <div class="row"><dt data-i18n="g_k2">납품 파일</dt><dd data-i18n-html="g_v2">파츠 분리 완료 PSD · <b>350dpi</b> · 세로 <b>6000px 이상</b></dd></div>
+            <div class="row"><dt data-i18n="g_k3">무료 수정</dt><dd data-i18n-html="g_v3">총 <b>2~3회</b> <span class="dim">(러프 1~2회 · 밑색·채색 1회)</span></dd></div>
+            <div class="row"><dt data-i18n="g_k4">예약 확정</dt><dd data-i18n-html="g_v4"><b>전액 입금 시에만 확정</b> · 취소 시 <b>총 견적의 95%만 환불</b></dd></div>
+            <div class="row"><dt data-i18n="g_k5">리깅</dt><dd data-i18n-html="g_v5">본 상품에 <b>미포함</b> (일러스트·파츠 분리 PSD 단품)</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="k">02</span><span class="acc-t" data-i18n="acc2">작업 과정</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body">
+          <ol class="steps">
+            <li data-i18n="step1">문의·견적</li>
+            <li data-i18n="step2">결제</li>
+            <li data-i18n="step3">러프 컨펌</li>
+            <li data-i18n="step4">선화·밑색 컨펌</li>
+            <li data-i18n="step5">채색·파츠 분리</li>
+            <li data-i18n="step6">최종 전달</li>
+          </ol>
+          <p class="acc-note" data-i18n="step_note">각 단계마다 컨펌을 받고 진행하며, 컨펌 이후 단계부터는 형태 수정이 어렵습니다.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="k">03</span><span class="acc-t" data-i18n="acc3">수정 규정</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body">
+          <ul class="bullets">
+            <li data-i18n-html="g_rev1">러프 단계에서 <b>1~2회</b>, 밑색·채색 단계에서 <b>1회</b> 수정이 가능합니다.</li>
+            <li data-i18n-html="g_rev2">파츠 분리·완성 이후에는 <b>형태 수정이 불가</b>하며, 누락·오류만 무상 보완합니다.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details>
+        <summary><span class="k">04</span><span class="acc-t" data-i18n="acc4">환불 · 저작권 규정</span><span class="plus" aria-hidden="true"></span></summary>
+        <div class="body">
+          <p class="acc-p" data-i18n-html="g_copy_p">저작권은 작가(<b>이나군</b>)에게 귀속됩니다. 리터칭 · 2차 가공 · 재배포 및 <b>AI 학습은 엄격히 금지</b>합니다.</p>
+          <dl class="rows">
+            <div class="row"><dt data-i18n="g_c1k">기본 포함</dt><dd data-i18n="g_c1v">개인 방송 (유튜브·치지직 등) · 방송용 썸네일 · SNS 홍보</dd></div>
+            <div class="row"><dt data-i18n="g_c2k">추가금 발생</dt><dd data-i18n-html="g_c2v">수익형 굿즈 · 기업 / 소속사 · 상업 음원·MV · 저작권 양도 및 비공개 요청 <span class="dim">(사전 문의)</span></dd></div>
+          </dl>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ 04 SLOT ============================ -->
+<section class="sec sec--wash" id="slot">
+  <div class="wrap">
+    <div class="shead">
+      <span class="num">04.</span>
+      <h2 class="stitle"><span data-i18n="sec4_title">슬롯 현황</span>
+        <svg class="uline" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M4 11.4C23 4.8 51 2.2 77 3.3c17 .7 30 2.7 39 4.5" fill="none" stroke="#2B75B8" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".95"/>
+          <path d="M9 13.2C29 7.8 58 5.9 84 6.7c11 .4 21 1.2 27 1" fill="none" stroke="#F3DC7C" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </h2>
+      <span class="en" data-i18n="sec4_en">SLOT</span>
+    </div>
+
+    <p class="lead" data-i18n="slot_lead">한 달에 한 분씩, 작업을 시작하는 달 기준으로 예약을 받고 있습니다.</p>
+
+    <div class="slots">
+      <div class="sh">
+        <div data-i18n="slot_th1">작업 시작 월</div>
+        <div data-i18n="slot_th2">예약</div>
+        <div data-i18n="slot_th3">상태</div>
+      </div>
+      <div class="sr">
+        <span class="m" data-i18n="month_12">12월</span>
+        <span class="n" data-slot-month="12">0<span> / 1</span></span>
+        <span class="s"><span class="state" data-slot-state="12" data-i18n="slot_open">모집중</span></span>
+      </div>
+      <div class="sr">
+        <span class="m" data-i18n="month_1">1월</span>
+        <span class="n" data-slot-month="1">0<span> / 1</span></span>
+        <span class="s"><span class="state" data-slot-state="1" data-i18n="slot_open">모집중</span></span>
+      </div>
+      <div class="sr">
+        <span class="m" data-i18n="month_2">2월</span>
+        <span class="n" data-slot-month="2">0<span> / 1</span></span>
+        <span class="s"><span class="state" data-slot-state="2" data-i18n="slot_open">모집중</span></span>
+      </div>
+    </div>
+    <p class="note" data-i18n="slot_note">※ 슬롯은 해당 월 작업 착수(시작) 기준입니다.</p>
+  </div>
+</section>
+
+<!-- ============================ 05 PRICE ============================ -->
+<section class="sec" id="price">
+  <div class="wrap">
+    <div class="shead">
+      <span class="num">05.</span>
+      <h2 class="stitle"><span data-i18n="sec5_title">가격 안내</span>
+        <svg class="uline" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M4 11.4C23 4.8 51 2.2 77 3.3c17 .7 30 2.7 39 4.5" fill="none" stroke="#2B75B8" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".95"/>
+          <path d="M9 13.2C29 7.8 58 5.9 84 6.7c11 .4 21 1.2 27 1" fill="none" stroke="#F3DC7C" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </h2>
+      <span class="en" data-i18n="sec5_en">ESTIMATE</span>
+    </div>
+
+    <h3 class="price-h"><span data-i18n="p_h1">기본 모델</span><i data-i18n="p_h1_note">1개 선택</i></h3>
+    <div class="plist">
+      <div class="prow" data-row>
+        <input class="pick" type="radio" id="m-half" name="model" value="half" data-key="m_half" data-price-key="m_half">
+        <div class="info">
+          <label class="nm" for="m-half" data-i18n="m_half">반신</label>
+          <span class="desc" data-i18n="m_half_d">허벅지 위까지 · 표정 3종 · 기본 명암 채색 · 필수 기본 파츠 분리</span>
+        </div>
+        <div class="pc" data-show-price="m_half"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="radio" id="m-full" name="model" value="full" data-key="m_full" data-price-key="m_full">
+        <div class="info">
+          <label class="nm" for="m-full" data-i18n="m_full">전신 기본</label>
+          <span class="desc" data-i18n="m_full_d">심플 의상 · 표정 3종 · 기본 명암 채색 · 필수 기본 파츠 분리</span>
+        </div>
+        <div class="pc" data-show-price="m_full"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="radio" id="m-fullq" name="model" value="fullq" data-key="m_fullq" data-price-key="m_fullq">
+        <div class="info">
+          <label class="nm" for="m-fullq" data-i18n="m_fullq">전신 풀퀄리티</label>
+          <span class="desc" data-i18n="m_fullq_d">고밀도 풀채색 · 디테일 의상·장식 · 표정 5종 · 세밀한 파츠 분리</span>
+        </div>
+        <div class="pc" data-show-price="m_fullq"></div>
+      </div>
+    </div>
+
+    <h3 class="price-h"><span data-i18n="p_h2">디자인 · 시트 · 밑바디</span><i data-i18n="p_h2_note">복수 선택</i></h3>
+    <div class="plist">
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-design" name="opt" value="design" data-group="design" data-key="d_design" data-price-key="d_design">
+        <div class="info">
+          <label class="nm" for="o-design" data-i18n="d_design">캐릭터 디자인</label>
+          <span class="desc" data-i18n="d_design_d">캐릭터 원안 없이 외관 · 의상 · 컨셉을 처음부터 신규 디자인</span>
+        </div>
+        <div class="pc" data-show-price="d_design" data-sign="plus"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-sheet" name="opt" value="sheet" data-group="design" data-key="d_sheet" data-price-key="d_sheet">
+        <div class="info">
+          <label class="nm" for="o-sheet" data-i18n="d_sheet">캐릭터 세부 설정 시트</label>
+          <span class="desc" data-i18n="d_sheet_d">정·측·후면 삼면도 + 의상·소품 디테일 확대 컷 + 시트 편집</span>
+        </div>
+        <div class="pc" data-show-price="d_sheet" data-sign="plus"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-base" name="opt" value="base" data-group="design" data-key="d_base" data-price-key="d_base">
+        <div class="info">
+          <label class="nm" for="o-base" data-i18n="d_base">신규 의상 대응용 밑바디</label>
+          <span class="desc" data-i18n="d_base_d">기본 소체 작업 기준 · 파츠 분리 추가금 별도</span>
+        </div>
+        <div class="pc" data-show-price="d_base" data-sign="plus"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-license" name="opt" value="license" data-consult="1" data-key="d_license">
+        <div class="info">
+          <label class="nm" for="o-license" data-i18n="d_license">상업적 이용 / 저작권 양도</label>
+          <span class="desc" data-i18n="d_license_d">사용 범위와 조건에 따라 금액이 달라지므로 상담 후 안내해 드립니다.</span>
+        </div>
+        <div class="pc"><small data-i18n="d_license_price">별도 문의</small></div>
+      </div>
+    </div>
+
+    <h3 class="price-h"><span data-i18n="p_h3">표정 · 추가 파츠</span><i data-i18n="p_h3_note">수량 선택</i></h3>
+    <p class="tcap" data-i18n="p_h3_cap">필요한 개수만큼 0개부터 하나씩 올려 주세요.</p>
+    <div class="plist">
+      <div class="prow prow--qty">
+        <div class="qty" data-qty-key="q_expr" data-price-key="q_expr" data-unit-key="unit_kind" data-qty="0">
+          <button type="button" data-step="-1" disabled aria-label="−">−</button>
+          <span class="n">0</span>
+          <button type="button" data-step="1" aria-label="+">+</button>
+        </div>
+        <div class="info">
+          <span class="nm" data-i18n="q_expr">추가 표정</span>
+          <span class="desc" data-i18n="q_expr_d">1종 기준 · 하트눈 · 반짝 · 창백 · 울먹 등</span>
+        </div>
+        <div class="pc" data-show-price="q_expr" data-sign="plus"></div>
+      </div>
+      <div class="prow prow--qty">
+        <div class="qty" data-qty-key="q_mouth" data-price-key="q_mouth" data-unit-key="unit_piece" data-qty="0">
+          <button type="button" data-step="-1" disabled aria-label="−">−</button>
+          <span class="n">0</span>
+          <button type="button" data-step="1" aria-label="+">+</button>
+        </div>
+        <div class="info">
+          <span class="nm" data-i18n="q_mouth">VBridger 입 파츠</span>
+          <span class="desc" data-i18n="q_mouth_d">1개 기준 · 메롱 혀 · 볼빵빵 등</span>
+        </div>
+        <div class="pc" data-show-price="q_mouth" data-sign="plus"></div>
+      </div>
+      <div class="prow prow--qty">
+        <div class="qty" data-qty-key="q_prop" data-price-key="q_prop" data-unit-key="unit_piece" data-qty="0">
+          <button type="button" data-step="-1" disabled aria-label="−">−</button>
+          <span class="n">0</span>
+          <button type="button" data-step="1" aria-label="+">+</button>
+        </div>
+        <div class="info">
+          <span class="nm" data-i18n="q_prop">안경 · 모자 등 탈착 소품</span>
+          <span class="desc" data-i18n="q_prop_d">1개 기준</span>
+        </div>
+        <div class="pc" data-show-price="q_prop" data-sign="plus"></div>
+      </div>
+      <div class="prow prow--qty">
+        <div class="qty" data-qty-key="q_hand" data-price-key="q_hand" data-unit-key="unit_piece" data-qty="0">
+          <button type="button" data-step="-1" disabled aria-label="−">−</button>
+          <span class="n">0</span>
+          <button type="button" data-step="1" aria-label="+">+</button>
+        </div>
+        <div class="info">
+          <span class="nm" data-i18n="q_hand">손 파츠 추가</span>
+          <span class="desc" data-i18n="q_hand_d">1개 기준 · 기본 통짜 파츠 (손가락 개별 분리는 별도 문의)</span>
+        </div>
+        <div class="pc" data-show-price="q_hand" data-sign="plus"></div>
+      </div>
+    </div>
+
+    <h3 class="price-h"><span data-i18n="p_part_h">추가 파츠</span><i data-i18n="p_part_note">단품 선택</i></h3>
+    <p class="tcap" data-i18n="p_part_cap">필요한 항목만 체크해 주세요.</p>
+    <div class="plist">
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-animal" name="opt" value="animal" data-group="parts" data-key="o_animal" data-price-key="o_animal">
+        <div class="info">
+          <label class="nm" for="o-animal" data-i18n="o_animal">동물 귀 + 꼬리</label>
+          <span class="desc" data-i18n="o_animal_d">귀 · 꼬리 파츠</span>
+        </div>
+        <div class="pc" data-show-price="o_animal" data-sign="plus"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-coat" name="opt" value="coat" data-group="parts" data-key="o_coat" data-price-key="o_coat">
+        <div class="info">
+          <label class="nm" for="o-coat" data-i18n="o_coat">겉옷 탈착 분리</label>
+          <span class="desc" data-i18n="o_coat_d">겉옷을 벗은 상태로도 사용할 수 있게 분리</span>
+        </div>
+        <div class="pc" data-show-price="o_coat" data-sign="plus"></div>
+      </div>
+      <div class="prow" data-row>
+        <input class="pick" type="checkbox" id="o-hair" name="opt" value="hair" data-group="parts" data-key="o_hair" data-price-key="o_hair" data-price-max-key="o_hair_max">
+        <div class="info">
+          <label class="nm" for="o-hair" data-i18n="o_hair">헤어 스타일 추가</label>
+          <span class="desc" data-i18n="o_hair_d">기본 헤어 외 스타일 1종 (기장·디테일에 따라 변동)</span>
+        </div>
+        <div class="pc" data-show-price="o_hair" data-price-max-key="o_hair_max" data-sign="plus"></div>
+      </div>
+    </div>
+
+    <h3 class="price-h"><span data-i18n="p_token_h">표정 토큰</span><i data-i18n="p_token_note">기본 3종 + 풀퀄리티 1종</i></h3>
+    <p class="tcap" data-i18n="p_token_cap">기본 제공되는 표정 3종과 풀퀄리티 추가 표정 1종 예시입니다.</p>
+    <div class="tokens">
+      <figure>
+        <div class="ph"><img src="./assets/17958085580_Re.jpg" alt="기본 표정 1 화난 표정" data-i18n-alt="tk1_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="tk1">기본 표정 1 (화난 표정)</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="./assets/17958085581_Re.jpg" alt="기본 표정 2 눈물" data-i18n-alt="tk2_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="tk2">기본 표정 2 (눈물)</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="./assets/17958085771_Re.jpg" alt="기본 표정 3 식은땀" data-i18n-alt="tk3_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="tk3">기본 표정 3 (식은땀)</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph gold"><img src="./assets/17958085584_Re.jpg" alt="풀퀄리티 표정 발그레" data-i18n-alt="tk4_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="tk4">풀퀄리티 +1종 (발그레)</span></figcaption>
+      </figure>
+    </div>
+
+    <h3 class="price-h"><span data-i18n="p_sample_h">추가 파츠 샘플</span><i data-i18n="p_sample_note">얼굴 · 동물귀</i></h3>
+    <p class="tcap" data-i18n="p_sample_cap">옵션 선택 시 추가되는 눈 · 입 · 동물귀 · 안경 파츠 예시입니다.</p>
+    <div class="tokens">
+      <figure>
+        <div class="ph"><img src="./assets/17958085583_Re.jpg" alt="추가 눈 파츠" data-i18n-alt="sm1_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="sm1">추가 파츠 (반짝반짝)</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="./assets/17958085770_Re.jpg" alt="추가 입 파츠" data-i18n-alt="sm2_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="sm2">추가 파츠 (볼빵빵)</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="./assets/17958085772_Re.jpg" alt="안경 파츠" data-i18n-alt="sm3_alt" loading="lazy" width="869" height="869"></div>
+        <figcaption><span data-i18n="sm3">추가 파츠 (안경)</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="./assets/17958085582_Re.jpg" alt="동물귀 파츠" data-i18n-alt="sm4_alt" loading="lazy" width="948" height="978"></div>
+        <figcaption><span data-i18n="sm4">파츠 (동물 귀)</span></figcaption>
+      </figure>
+    </div>
+
+    <p class="note" data-i18n="p_note">※ 별도 문의 항목은 합계에 포함되지 않습니다. 최종 금액은 상담 후 확정됩니다.</p>
+
+    <h3 class="price-h" id="estimate"><span data-i18n="p_sum_h">예상 견적</span></h3>
+    <div class="sum">
+      <div class="srow"><dt data-i18n="sum_model">기본 모델</dt><dd id="sum-model">선택 전</dd></div>
+      <div class="srow"><dt data-i18n="sum_design">디자인·시트</dt><dd id="sum-design">선택 없음</dd></div>
+      <div class="srow"><dt data-i18n="sum_parts">표정·추가 파츠</dt><dd id="sum-parts">선택 없음</dd></div>
+      <div class="srow"><dt data-i18n="sum_consult">별도 문의</dt><dd id="sum-consult">없음</dd></div>
+      <div class="total"><span data-i18n="sum_total">합계</span><b id="sum-total" class="off">모델 선택 전</b></div>
+    </div>
+
+    <div class="pay">
+      <span class="k" data-i18n="pay_h">결제 안내</span>
+      <span class="v" id="pay-method" data-i18n="pay_method">계좌이체 (KRW)</span>
+      <span class="n" data-i18n="pay_note">원화 계좌이체로 진행합니다. 입금 확인 후 작업을 시작하며, 예약은 전액 입금 시 확정됩니다.</span>
+    </div>
+    <p class="note" data-i18n="fx_note">※ 해외 결제(PayPal)는 환율 및 수수료에 따라 견적 시 금액이 변동될 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- ============================ 06 APPLY ============================ -->
+<section class="sec apply" id="apply">
+  <div class="wrap">
+    <div class="shead">
+      <span class="num">06.</span>
+      <h2 class="stitle"><span data-i18n="sec6_title">신청서</span>
+        <svg class="uline" viewBox="0 0 120 14" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M4 11.4C23 4.8 51 2.2 77 3.3c17 .7 30 2.7 39 4.5" fill="none" stroke="#2B75B8" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke" opacity=".95"/>
+          <path d="M9 13.2C29 7.8 58 5.9 84 6.7c11 .4 21 1.2 27 1" fill="none" stroke="#F3DC7C" stroke-width="2.6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </h2>
+      <span class="en" data-i18n="sec6_en">APPLY</span>
+    </div>
+
+    <div class="washbox" data-i18n-html="apply_note">아래 내용을 채운 뒤 <b>신청서 복사하기</b>를 누르면, 선택한 옵션과 예상 금액이 정리된 글로 복사됩니다. 이메일(<b>inagunng@gmail.com</b>) 또는 X(<b>@iinagunn</b>) DM으로 보내 주세요.</div>
+
+    <div class="fields">
+      <div class="field">
+        <label for="f-nick" data-i18n="f_nick">신청자 닉네임</label>
+        <input class="input" id="f-nick" type="text" autocomplete="nickname" placeholder="활동명 또는 닉네임" data-i18n-ph="f_nick_ph">
+      </div>
+
+      <div class="field">
+        <label for="f-concept"><span data-i18n="f_concept">캐릭터 자료 / 컨셉</span><i data-i18n="f_concept_hint">보유 설정, 레퍼런스, 원하시는 분위기</i></label>
+        <input class="input" id="f-concept" type="text" placeholder="보유하신 캐릭터 설정, 참고 이미지 링크, 원하시는 분위기 등을 적어 주세요." data-i18n-ph="f_concept_ph">
+      </div>
+
+      <div class="field">
+        <label for="f-month" data-i18n="f_month">희망 작업 시작 월</label>
+        <select class="input" id="f-month">
+          <option value="undecided" data-i18n="month_undecided">미정 (상담 후 결정)</option>
+          <option value="12" data-i18n="month_12">12월</option>
+          <option value="1" data-i18n="month_1">1월</option>
+          <option value="2" data-i18n="month_2">2월</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <span class="label" data-i18n="f_use">사용 용도</span>
+        <div class="radios">
+          <label for="use-personal"><input type="radio" id="use-personal" name="use" value="personal" checked><span data-i18n="use_personal">개인 방송용</span></label>
+          <label for="use-business"><input type="radio" id="use-business" name="use" value="business"><span data-i18n="use_business">상업용</span></label>
+        </div>
+        <p class="fnote" data-i18n="use_note">상업적 이용 · 저작권 양도는 ‘디자인 · 시트 · 밑바디’의 별도 문의 항목입니다.</p>
+      </div>
+
+      <div class="field">
+        <label for="f-etc" data-i18n="f_etc">희망 마감일 / 기타 요청</label>
+        <input class="input" id="f-etc" type="text" placeholder="희망 마감일, 꼭 지켜야 할 요소, 문의 사항을 적어 주세요." data-i18n-ph="f_etc_ph">
+      </div>
+    </div>
+
+    <div class="grand">
+      <span data-i18n="grand_label">총 예상 금액</span>
+      <b id="grand-total" class="off">모델 선택 전</b>
+    </div>
+
+    <button class="cta" id="copy-btn" type="button" data-i18n="copy_btn">신청서 복사하기</button>
+    <p class="status" id="copy-status" aria-live="polite"></p>
+    <div class="fallback" id="copy-fallback" hidden tabindex="0" aria-label="복사할 신청서 내용"></div>
+
+    <p class="contact-line" id="contact-line"></p>
+  </div>
+</section>
+
+<!-- ===================== 플로팅 목차 토글 (01~06 + TOP) ===================== -->
+<div class="toc" id="toc">
+  <nav class="toc-panel" id="toc-panel" aria-label="섹션 목차" data-i18n-aria="toc_label" hidden>
+    <p class="toc-head" data-i18n="toc_head">INDEX</p>
+    <ol class="toc-list">
+      <li><a href="#pf"><span class="toc-num">01</span><span data-i18n="toc_1">포트폴리오</span></a></li>
+      <li><a href="#about"><span class="toc-num">02</span><span data-i18n="toc_2">작가 소개</span></a></li>
+      <li><a href="#guide"><span class="toc-num">03</span><span data-i18n="toc_3">작업 안내</span></a></li>
+      <li><a href="#slot"><span class="toc-num">04</span><span data-i18n="toc_4">슬롯 현황</span></a></li>
+      <li><a href="#price"><span class="toc-num">05</span><span data-i18n="toc_5">가격 안내</span></a></li>
+      <li><a href="#apply"><span class="toc-num">06</span><span data-i18n="toc_6">신청서</span></a></li>
+    </ol>
+    <a class="toc-top" href="#top" data-i18n="toc_top">▲ TOP</a>
+  </nav>
+  <button class="toc-btn" id="toc-btn" type="button" aria-expanded="false" aria-controls="toc-panel">
+    <span class="toc-btn-ico" aria-hidden="true"></span>
+    <span class="toc-btn-txt" data-i18n="toc_btn">목차</span>
+  </button>
+</div>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="foot">
+  <p class="orn" aria-hidden="true">✦ ◆ ✦</p>
+  <p data-i18n-html="foot1">옵션 조합이 고민되신다면 <b>inagunng@gmail.com</b> 또는 X <b>@iinagunn</b>로 편하게 남겨 주세요.</p>
+  <p data-i18n="foot2">예산과 일정에 맞춰 안내해 드립니다.</p>
+</footer>
+
+<script src="./site-config.js"></script>
+<script src="./i18n.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
