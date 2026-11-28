@@ -74,7 +74,8 @@
       n: String(left),
       word: left === 1 ? 'slot' : 'slots',
       email: CFG.contact.email,
-      x: CFG.contact.x
+      x: CFG.contact.x,
+      ig: CFG.contact.instagram || ''
     };
   }
 
@@ -144,6 +145,7 @@
     renderPrices();
     render();
     buildContact();
+    buildSns();
     paint();
 
     if (persist !== false) {
@@ -365,6 +367,16 @@
     el.appendChild(mail);
     el.appendChild(sep);
     el.appendChild(x);
+
+    if (CFG.contact.instagram && CFG.contact.instagramUrl) {
+      el.appendChild(document.createTextNode(' · '));
+      var ig = document.createElement('a');
+      ig.href = CFG.contact.instagramUrl;
+      ig.target = '_blank';
+      ig.rel = 'noopener noreferrer';
+      ig.textContent = 'Instagram ' + CFG.contact.instagram;
+      el.appendChild(ig);
+    }
   }
 
   /* ---------- 신청서 복사 ---------- */
@@ -434,7 +446,7 @@
     lines.push(T('ct_n2'));
     lines.push(T('ct_n3'));
     lines.push(T('ct_pay') + T('pay_method'));
-    lines.push(T('ct_contact') + CFG.contact.email + ' / X ' + CFG.contact.x);
+    lines.push(T('ct_contact') + CFG.contact.email + ' / X ' + CFG.contact.x + (CFG.contact.instagram ? ' / Instagram ' + CFG.contact.instagram : ''));
 
     return lines.join('\n');
   }
@@ -739,9 +751,125 @@
     });
   });
 
+  /* ---------- SNS · 채널 바로가기 ---------- */
+
+  function extLink(el, url) {
+    if (!el || !url) { return; }
+    el.href = url;
+    el.target = '_blank';
+    el.rel = 'noopener noreferrer';
+  }
+
+  function buildSns() {
+    var c = CFG.contact || {};
+
+    ['#sns-ig', '#home-ig', '#soon-ig'].forEach(function (sel) { extLink($(sel), c.instagramUrl); });
+    ['#sns-x', '#home-x', '#soon-x'].forEach(function (sel) { extLink($(sel), c.xUrl); });
+
+    var mail = $('#soon-mail');
+    if (mail && c.email) { mail.href = 'mailto:' + c.email; }
+
+    /* BOOTH: boothUrl 이 채워지면 바로 링크, 비어 있으면 준비 중 안내 */
+    var booth = $('#booth-link');
+    if (!booth) { return; }
+    var ready = !!(CFG.boothUrl && String(CFG.boothUrl).trim());
+    booth.setAttribute('data-booth-ready', ready ? '1' : '0');
+    if (ready) {
+      booth.href = String(CFG.boothUrl).trim();
+      booth.target = '_blank';
+      booth.rel = 'noopener noreferrer';
+      booth.removeAttribute('role');
+      booth.removeAttribute('aria-haspopup');
+    } else {
+      booth.href = '#';
+      booth.removeAttribute('target');
+      booth.removeAttribute('rel');
+      booth.setAttribute('role', 'button');
+    }
+  }
+
+  var toastEl = $('#toast');
+  var toastTimer = null;
+
+  function toast(msg) {
+    if (!toastEl) { return; }
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () { toastEl.classList.remove('is-show'); }, 2800);
+  }
+
+  var boothBtn = $('#booth-link');
+  if (boothBtn) {
+    boothBtn.addEventListener('click', function (e) {
+      if (boothBtn.getAttribute('data-booth-ready') === '1') { return; }
+      e.preventDefault();
+      toast(T('booth_soon'));
+    });
+  }
+
+  /* ---------- 카테고리 뷰 전환 (홈 / Live2D / 일러스트) ---------- */
+
+  var VIEW_IDS = { home: 'view-home', live2d: 'view-live2d', illustration: 'view-illustration' };
+  var L2D_SECTIONS = ['pf', 'about', 'guide', 'slot', 'price', 'apply', 'estimate'];
+  var currentView = 'home';
+
+  function viewFor(hash) {
+    var h = String(hash || '').replace(/^#/, '');
+    if (h === 'illustration') { return 'illustration'; }
+    if (h === 'live2d' || L2D_SECTIONS.indexOf(h) >= 0) { return 'live2d'; }
+    return 'home';
+  }
+
+  function showView(name) {
+    Object.keys(VIEW_IDS).forEach(function (k) {
+      var el = document.getElementById(VIEW_IDS[k]);
+      if (el) { el.hidden = (k !== name); }
+    });
+    currentView = name;
+    document.body.setAttribute('data-view', name);
+    if (name !== 'live2d') { setToc(false); }
+    try { window.dispatchEvent(new Event('resize')); } catch (e) {}
+    if (name === 'live2d') { window.requestAnimationFrame(markCurrent); }
+  }
+
+  function scrollToId(id) {
+    var el = id ? document.getElementById(id) : null;
+    if (!el) { window.scrollTo(0, 0); return; }
+    try { el.scrollIntoView({ block: 'start' }); }
+    catch (e) { window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - 76); }
+  }
+
+  function onHashChange() {
+    var hash = location.hash;
+    var id = String(hash || '').replace(/^#/, '');
+    var next = viewFor(hash);
+    var changed = (next !== currentView);
+
+    if (changed) {
+      showView(next);
+      if (!id || id === 'home') { window.scrollTo(0, 0); }
+      else { window.requestAnimationFrame(function () { scrollToId(id); }); }
+    } else if (!id || id === 'home') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else if (id === 'live2d' || id === 'illustration') {
+      scrollToId(id);
+    }
+  }
+
+  window.addEventListener('hashchange', onHashChange);
+
   /* ---------- 시작 ---------- */
 
   var saved = null;
   try { saved = localStorage.getItem('inagun-lang'); } catch (e) {}
   applyLang(saved && I18N[saved] ? saved : (CFG.defaultLang || 'ko'), false);
+
+  /* 첫 진입: 해시에 맞는 뷰를 열고 해당 위치로 이동 */
+  var startHash = location.hash;
+  var startId = String(startHash || '').replace(/^#/, '');
+  showView(viewFor(startHash));
+  if (startId && startId !== 'home') {
+    window.requestAnimationFrame(function () { scrollToId(startId); });
+  }
 })();

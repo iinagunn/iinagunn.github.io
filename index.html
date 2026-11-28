@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
 </head>
-<body id="top">
+<body id="top" data-view="home">
 
 <!-- ============================ HEADER ============================ -->
 <header class="site-head">
@@ -26,27 +26,48 @@
       <button type="button" data-lang="ja" aria-pressed="false" lang="ja">日本語</button>
       <button type="button" data-lang="en" aria-pressed="false" lang="en">ENGLISH</button>
     </div>
-    <a class="brand" href="#top">
+    <a class="brand" href="#home">
       <img src="./assets/17958085100_Re.jpg" alt="이나군 날개 로고" data-i18n-alt="logo_alt">
       <span class="brand-name" data-i18n="brand">이나군</span>
     </a>
-    <nav class="nav">
+    <nav class="nav nav--cats" aria-label="카테고리">
+      <a href="#live2d" data-i18n="nav_l2d">Live2D</a>
+      <a href="#illustration" data-i18n="nav_ill">일러스트</a>
+    </nav>
+    <nav class="nav nav--l2d" aria-label="Live2D 섹션">
       <a href="#pf" data-i18n="nav_pf">포트폴리오</a>
       <a href="#price" data-i18n="nav_price">가격</a>
       <a href="#apply" data-i18n="nav_apply">신청서</a>
     </nav>
+    <!-- SNS 바로가기: 주소는 site-config.js 의 contact 값이 적용됩니다 -->
+    <div class="sns" role="group" aria-label="SNS" data-i18n-aria="sns_group_aria">
+      <a class="sns-link" id="sns-ig" href="https://www.instagram.com/iinagunn" target="_blank" rel="noopener noreferrer"
+         aria-label="Instagram @iinagunn" data-i18n-aria="sns_ig_aria">
+        <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.9" cy="7.1" r="1.2" fill="currentColor"/></svg>
+        <span class="sns-lb" data-i18n="sns_ig">Instagram</span>
+      </a>
+      <a class="sns-link" id="sns-x" href="https://x.com/iinagunn" target="_blank" rel="noopener noreferrer"
+         aria-label="X @iinagunn" data-i18n-aria="sns_x_aria">
+        <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="currentColor"/></svg>
+        <span class="sns-lb" data-i18n="sns_x">X</span>
+      </a>
+    </div>
   </div>
 </header>
 
-<!-- ============================ HERO ============================ -->
-<section class="hero">
+<main id="main">
+
+<!-- ======================= VIEW : HOME (카테고리 선택) ======================= -->
+<div class="view view--home" id="view-home">
+
+<section class="hero hero--home">
   <div class="hband"></div>
   <div class="wrap hinner">
     <div class="hrow">
       <div class="txt">
-        <p class="eyebrow">INAGUN · LIVE2D ILLUSTRATION</p>
-        <h1 data-i18n-html="hero_h1">안녕하세요!<br>일러스트레이터 <span class="mark">이나군</span>입니다.</h1>
-        <p class="hero-desc" data-i18n-html="hero_desc">Live2D 버츄얼 일러스트(리깅 미포함 · 파츠 분리 PSD 단품)를 작업하고 있습니다.<br>반신·전신, 캐릭터 디자인 및 설정 시트까지 편하게 상담 가능합니다.<br><b>{slot}</b></p>
+        <p class="eyebrow">INAGUN · ILLUSTRATION</p>
+        <h1 data-i18n-html="home_h1">안녕하세요!<br>일러스트레이터 <span class="mark">이나군</span>입니다.</h1>
+        <p class="hero-desc" data-i18n-html="home_desc">Live2D 버츄얼 일러스트부터 캐릭터 일러스트 · 굿즈 · 방송용 이미지까지 작업하고 있습니다.<br>보고 싶은 작업을 골라 주세요.</p>
       </div>
       <!-- 로고: 새 로고가 나오면 assets/ 폴더에 넣고 아래 src만 바꾸면 됩니다 -->
       <div class="logo">
@@ -54,6 +75,73 @@
       </div>
     </div>
 
+    <!-- 카테고리 2종 선택 카드 -->
+    <div class="cats">
+      <a class="cat" href="#live2d">
+        <span class="cat-thumb">
+          <img src="./assets/17958085230_Re.jpg" alt="Live2D 일러스트 작업물 Silver_fox" loading="lazy">
+          <span class="cat-no">01</span>
+        </span>
+        <span class="cat-body">
+          <span class="cat-tag cat-tag--open" data-i18n="badge3">{m}월 {n}자리 모집중</span>
+          <strong class="cat-name" data-i18n="cat_l2d_title">Live2D 버츄얼 일러스트</strong>
+          <span class="cat-sub" data-i18n="cat_l2d_sub">파츠 분리 PSD · 반신 · 전신 · 캐릭터 디자인</span>
+          <span class="cat-go" data-i18n="cat_go">포트폴리오 · 가격 보기 →</span>
+        </span>
+      </a>
+
+      <a class="cat cat--soon" href="#illustration">
+        <span class="cat-thumb cat-thumb--soon">
+          <i>NEXT WORKS</i>
+          <b>COMING SOON</b>
+          <s></s>
+        </span>
+        <span class="cat-body">
+          <span class="cat-tag cat-tag--soon" data-i18n="cat_soon_tag">준비 중</span>
+          <strong class="cat-name" data-i18n="cat_ill_title">일러스트 · 굿즈 · 방송용</strong>
+          <span class="cat-sub" data-i18n="cat_ill_sub">캐릭터 일러스트 · 굿즈 · MV · 방송용 이미지</span>
+          <span class="cat-go" data-i18n="cat_go_soon">준비 상황 보기 →</span>
+        </span>
+      </a>
+    </div>
+
+    <!-- SNS · 채널 바로가기 (BOOTH는 site-config.js 의 boothUrl 이 비어 있으면 준비 중 안내) -->
+    <div class="chans">
+      <p class="chans-h">SNS · CHANNEL</p>
+      <div class="chans-row">
+        <a class="sns-link sns-link--lg" id="home-ig" href="https://www.instagram.com/iinagunn" target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram @iinagunn" data-i18n-aria="sns_ig_aria">
+          <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.9" cy="7.1" r="1.2" fill="currentColor"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a class="sns-link sns-link--lg" id="home-x" href="https://x.com/iinagunn" target="_blank" rel="noopener noreferrer"
+           aria-label="X @iinagunn" data-i18n-aria="sns_x_aria">
+          <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="currentColor"/></svg>
+          <span>X</span>
+        </a>
+        <a class="sns-link sns-link--lg sns-link--booth" id="booth-link" href="#" data-i18n-aria="booth_aria" aria-label="BOOTH 스토어">
+          <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.7 8.2h14.6l-1.3 11.1a1.6 1.6 0 0 1-1.6 1.4H7.6A1.6 1.6 0 0 1 6 19.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.6 8.2V6.6a3.4 3.4 0 0 1 6.8 0v1.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>BOOTH</span>
+        </a>
+      </div>
+    </div>
+
+    <p class="hnote" data-i18n="home_note">※ Live2D 슬롯은 한 달에 한 자리씩 모집하며, 마감 시 금액이 인상될 수 있습니다.</p>
+  </div>
+</section>
+
+</div><!-- /view-home -->
+
+<!-- ======================= VIEW : LIVE2D ======================= -->
+<div class="view view--live2d" id="view-live2d" hidden>
+
+<section class="cathero" id="live2d">
+  <div class="hband"></div>
+  <div class="wrap cathero-in">
+    <a class="back" href="#home">← <span data-i18n="back_home">메인</span></a>
+    <p class="eyebrow">CATEGORY 01 · LIVE2D</p>
+    <h1 class="cat-h1" data-i18n="cat_l2d_title">Live2D 버츄얼 일러스트</h1>
+    <p class="cat-p" data-i18n-html="cat_l2d_desc">리깅 미포함 · 파츠 분리 PSD 단품.<br>반신·전신, 캐릭터 디자인 및 설정 시트까지 편하게 상담 가능합니다.</p>
     <div class="badges">
       <span class="pill pill--line" data-i18n="badge1">리깅 미포함 · PSD 단품</span>
       <span class="pill pill--cream" data-i18n="badge2">반신 · 전신 · 디자인 시트</span>
@@ -533,7 +621,7 @@
       <span class="en" data-i18n="sec6_en">APPLY</span>
     </div>
 
-    <div class="washbox" data-i18n-html="apply_note">아래 내용을 채운 뒤 <b>신청서 복사하기</b>를 누르면, 선택한 옵션과 예상 금액이 정리된 글로 복사됩니다. 이메일(<b>inagunng@gmail.com</b>) 또는 X(<b>@iinagunn</b>) DM으로 보내 주세요.</div>
+    <div class="washbox" data-i18n-html="apply_note">아래 내용을 채운 뒤 <b>신청서 복사하기</b>를 누르면, 선택한 옵션과 예상 금액이 정리된 글로 복사됩니다. 이메일(<b>inagunng@gmail.com</b>) 또는 X(<b>@iinagunn</b>) · Instagram(<b>@iinagunn</b>) DM으로 보내 주세요.</div>
 
     <div class="fields">
       <div class="field">
@@ -584,6 +672,59 @@
   </div>
 </section>
 
+</div><!-- /view-live2d -->
+
+<!-- ======================= VIEW : ILLUSTRATION (준비 중) ======================= -->
+<div class="view view--illust" id="view-illustration" hidden>
+
+<section class="cathero cathero--soon" id="illustration">
+  <div class="hband"></div>
+  <div class="wrap cathero-in">
+    <a class="back" href="#home">← <span data-i18n="back_home">메인</span></a>
+    <p class="eyebrow">CATEGORY 02 · ILLUSTRATION</p>
+    <h1 class="cat-h1" data-i18n="cat_ill_title">일러스트 · 굿즈 · 방송용</h1>
+    <p class="cat-p" data-i18n-html="cat_ill_desc">캐릭터 일러스트 · 굿즈 · MV · 방송용 이미지 작업을 준비하고 있습니다.</p>
+  </div>
+</section>
+
+<section class="sec sooner">
+  <div class="wrap">
+    <div class="soonbig">
+      <i class="soonbig-i">NEXT WORKS</i>
+      <b class="soonbig-b">COMING SOON</b>
+      <s class="soonbig-s"></s>
+      <p class="soonbig-t" data-i18n="ill_soon_title">지금 준비하고 있습니다</p>
+      <p class="soonbig-p" data-i18n-html="ill_soon_desc">캐릭터 일러스트 · 굿즈 · MV · 방송용 이미지 작업을 준비 중입니다.<br>오픈 전 상담이나 문의는 아래 연락처로 편하게 남겨 주세요.</p>
+
+      <div class="soonbig-links">
+        <a class="sns-link sns-link--lg" id="soon-mail" href="mailto:inagunng@gmail.com">
+          <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.6" y="5" width="18.8" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.2 7.4 12 13l7.8-5.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span>inagunng@gmail.com</span>
+        </a>
+        <a class="sns-link sns-link--lg" id="soon-ig" href="https://www.instagram.com/iinagunn" target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram @iinagunn" data-i18n-aria="sns_ig_aria">
+          <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.9" cy="7.1" r="1.2" fill="currentColor"/></svg>
+          <span>Instagram @iinagunn</span>
+        </a>
+        <a class="sns-link sns-link--lg" id="soon-x" href="https://x.com/iinagunn" target="_blank" rel="noopener noreferrer"
+           aria-label="X @iinagunn" data-i18n-aria="sns_x_aria">
+          <svg class="sns-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z" fill="currentColor"/></svg>
+          <span>X @iinagunn</span>
+        </a>
+      </div>
+
+      <div class="soonbig-nav">
+        <a class="btn btn--ghost" href="#home" data-i18n="back_main">← 메인</a>
+        <a class="btn btn--solid" href="#live2d" data-i18n="go_l2d">Live2D 보러가기 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- /view-illustration -->
+
+</main>
+
 <!-- ===================== 플로팅 목차 토글 (01~06 + TOP) ===================== -->
 <div class="toc" id="toc">
   <nav class="toc-panel" id="toc-panel" aria-label="섹션 목차" data-i18n-aria="toc_label" hidden>
@@ -596,7 +737,8 @@
       <li><a href="#price"><span class="toc-num">05</span><span data-i18n="toc_5">가격 안내</span></a></li>
       <li><a href="#apply"><span class="toc-num">06</span><span data-i18n="toc_6">신청서</span></a></li>
     </ol>
-    <a class="toc-top" href="#top" data-i18n="toc_top">▲ TOP</a>
+    <a class="toc-top" href="#live2d" data-i18n="toc_top">▲ TOP</a>
+    <a class="toc-main" href="#home"><span data-i18n="back_main_toc">← 메인으로</span></a>
   </nav>
   <button class="toc-btn" id="toc-btn" type="button" aria-expanded="false" aria-controls="toc-panel">
     <span class="toc-btn-ico" aria-hidden="true"></span>
@@ -605,6 +747,7 @@
 </div>
 
 <!-- ============================ FOOTER ============================ -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <footer class="foot">
   <p class="orn" aria-hidden="true">✦ ◆ ✦</p>
   <p data-i18n-html="foot1">옵션 조합이 고민되신다면 <b>inagunng@gmail.com</b> 또는 X <b>@iinagunn</b>로 편하게 남겨 주세요.</p>

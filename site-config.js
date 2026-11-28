@@ -10,7 +10,11 @@ window.INAGUN_CONFIG = {
   contact: {
     email: 'inagunng@gmail.com',
     x: '@iinagunn',
-    xUrl: 'https://x.com/iinagunn'
+    xUrl: 'https://x.com/iinagunn',
+    instagram: '@iinagunn',
+    instagramUrl: 'https://www.instagram.com/iinagunn',
+    boothUrl: ''        // BOOTH 스토어 주소. 채워 넣으면 버튼이 바로 그 링크로 열리고,
+                        // 비어 있으면 "BOOTH 스토어는 현재 준비 중입니다" 안내가 뜹니다.
   },
 
   /* ---------- 현재 모집 중인 슬롯 (메인 문구에도 쓰입니다) ---------- */
