@@ -404,7 +404,7 @@ html[data-lang="en"] .hero h1{letter-spacing:-.02em;}
 .po-desc{margin:7px 0 0;font-size:14.5px;line-height:1.8;color:var(--body);}
 .po-shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0;}
 .po-shot{margin:0;padding:9px;border:1px solid var(--line);border-radius:var(--r-md);background:#fff;}
-.po-shot img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;border-radius:8px;background:var(--ivory);}
+.po-shot img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;border-radius:8px;background:var(--ivory);}
 .po-shot figcaption{margin:8px 0 0;font-size:12px;line-height:1.45;font-weight:700;color:#5B728A;text-align:center;}
 .po-contact{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;
