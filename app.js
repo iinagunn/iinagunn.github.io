@@ -763,8 +763,9 @@
   function buildSns() {
     var c = CFG.contact || {};
 
-    ['#sns-ig', '#home-ig', '#soon-ig'].forEach(function (sel) { extLink($(sel), c.instagramUrl); });
-    ['#sns-x', '#home-x', '#soon-x'].forEach(function (sel) { extLink($(sel), c.xUrl); });
+    ['#sns-ig', '#home-ig', '#soon-ig', '#ext-ig'].forEach(function (sel) { extLink($(sel), c.instagramUrl); });
+    ['#sns-x', '#home-x', '#soon-x', '#ext-x'].forEach(function (sel) { extLink($(sel), c.xUrl); });
+    ['#ext-artmug', '#home-artmug', '#soon-artmug'].forEach(function (sel) { extLink($(sel), c.artmugUrl); });
 
     var mail = $('#soon-mail');
     if (mail && c.email) { mail.href = 'mailto:' + c.email; }
@@ -837,7 +838,7 @@
     var el = id ? document.getElementById(id) : null;
     if (!el) { window.scrollTo(0, 0); return; }
     try { el.scrollIntoView({ block: 'start' }); }
-    catch (e) { window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - 76); }
+    catch (e) { window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - 112); }
   }
 
   function onHashChange() {
