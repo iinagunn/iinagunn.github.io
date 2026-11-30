@@ -157,6 +157,7 @@ html[data-lang="en"] .stitle{letter-spacing:-.02em;}
 .ext:hover{background:var(--wash);border-color:var(--blue-soft);color:var(--blue);}
 .ext--artmug{border-color:var(--cream-edge);background:var(--cream);color:#6B5714;}
 .ext--artmug:hover{background:#FFF7CF;border-color:#E0C954;color:#5C4A10;}
+.ext-lb-sm{display:none;}
 
 .lang{
   display:flex;flex:0 0 auto;gap:2px;padding:3px;
@@ -874,6 +875,8 @@ html[data-lang="en"] .cat-h1{letter-spacing:-.02em;}
 
 @media (max-width:430px){
   .wrap{padding:0 16px;}
+  .ext-lb-full{display:none;}
+  .ext-lb-sm{display:inline;}
   .lang button{padding:5px 6px;font-size:10.5px;}
   .brand-name{font-size:13px;}
   .slots .sh div,.slots .sr .n,.slots .sr .s{flex-basis:62px;}
