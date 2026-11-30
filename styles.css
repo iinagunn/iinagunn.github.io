@@ -384,6 +384,48 @@ html[data-lang="en"] .hero h1{letter-spacing:-.02em;}
 .yt-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;}
 .yt-credit{margin:10px 2px 0;font-size:12px;line-height:1.6;color:var(--mute);text-align:right;}
 
+/* ---------- 01-B 선예약 모델 (낚시꾼 심해 아귀) ---------- */
+
+.preorder{
+  margin:34px auto 0;max-width:720px;padding:clamp(18px,3.4vw,28px);
+  border:1px solid #E3DFC9;border-radius:var(--r-lg);
+  background:
+    radial-gradient(circle at 100% 0,rgba(255,245,189,.5) 0%,rgba(255,245,189,0) 46%),
+    linear-gradient(180deg,#fff 0%,var(--wash) 100%);
+  box-shadow:var(--shadow);
+}
+.po-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;}
+.po-badge{
+  display:inline-block;padding:6px 12px;border:1px solid var(--cream-edge);border-radius:999px;
+  background:var(--cream);font-size:12px;font-weight:800;letter-spacing:-.01em;color:#6B5714;
+}
+.po-en{font-family:Georgia,serif;font-size:10.5px;font-weight:700;letter-spacing:.18em;color:#A9B8C8;white-space:nowrap;}
+.po-title{margin:13px 0 0;font-size:clamp(18px,2.8vw,22px);line-height:1.35;font-weight:800;letter-spacing:-.03em;color:var(--ink);}
+.po-desc{margin:7px 0 0;font-size:14.5px;line-height:1.8;color:var(--body);}
+.po-shots{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 0;}
+.po-shot{margin:0;padding:9px;border:1px solid var(--line);border-radius:var(--r-md);background:#fff;}
+.po-shot img{display:block;width:100%;aspect-ratio:3/4;object-fit:contain;border-radius:8px;background:var(--ivory);}
+.po-shot figcaption{margin:8px 0 0;font-size:12px;line-height:1.45;font-weight:700;color:#5B728A;text-align:center;}
+.po-contact{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;
+  margin:16px 0 0;padding:10px 12px;border-radius:10px;background:var(--wash);
+  font-size:12.5px;line-height:1.6;font-weight:600;color:#2B5D94;text-align:center;
+}
+.po-contact .lb{font-weight:800;color:var(--blue-deep);}
+.po-contact a{color:#2B5D94;font-weight:700;text-decoration:none;border-bottom:1px solid #C7DCF0;}
+.po-contact a:hover{color:var(--blue-deep);border-bottom-color:var(--blue);}
+.po-contact .dot{color:#A9B8C8;}
+.po-note{margin:10px 0 0;font-size:12px;line-height:1.6;color:var(--mute);text-align:center;}
+
+@media (max-width:560px){
+  .preorder{margin-top:26px;padding:16px 14px;}
+  .po-shots{grid-template-columns:1fr;gap:10px;}
+  .po-desc{font-size:14px;}
+  .po-title{margin-top:11px;}
+  .po-contact{font-size:12px;gap:4px;padding:9px 10px;}
+  .po-note{font-size:11.5px;}
+}
+
 /* ---------- 02 about ---------- */
 
 .about-p{margin:0;font-size:15.5px;line-height:1.95;color:var(--body);}
