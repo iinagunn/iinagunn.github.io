@@ -77,14 +77,14 @@ slots: { openMonth: 12, total: 1, booked: { 12: 0, 1: 0, 2: 0 } }
 - 영상이 없는 동안에는 `.ytbox` 블록 전체를 지우면 됩니다.
 
 ### 4) 로고 교체
-지금은 아트머그에 쓰던 날개 로고(`assets/17958085100_Re.jpg`)가 임시로 들어가 있습니다.
+지금은 이나군이 직접 다듬은 새 날개 로고(`assets/inagun-wing-logo.jpg`, 1500×1500)가 들어가 있습니다.
 새 로고를 `assets/logo.png`(또는 jpg)로 저장한 뒤 `index.html`에서 두 곳만 바꾸면 됩니다.
 
 ```html
 <!-- 헤더 -->
-<img src="./assets/17958085100_Re.jpg" ...>
+<img src="./assets/inagun-wing-logo.jpg" ...>
 <!-- 인사말 오른쪽 -->
-<img src="./assets/17958085100_Re.jpg" ...>
+<img src="./assets/inagun-wing-logo.jpg" ...>
 ```
 
 ### 5) 문구 · 번역
