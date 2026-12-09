@@ -770,13 +770,16 @@
     var mail = $('#soon-mail');
     if (mail && c.email) { mail.href = 'mailto:' + c.email; }
 
-    /* BOOTH: boothUrl 이 채워지면 바로 링크, 비어 있으면 준비 중 안내 */
+    /* BOOTH: contact.boothUrl 이 채워지면 바로 링크, 비어 있으면 준비 중 안내 */
+    var boothUrl = String((c.boothUrl || CFG.boothUrl || '')).trim();
+    ['#ext-booth', '#pf-booth', '#soon-booth'].forEach(function (sel) { extLink($(sel), boothUrl); });
+
     var booth = $('#booth-link');
     if (!booth) { return; }
-    var ready = !!(CFG.boothUrl && String(CFG.boothUrl).trim());
+    var ready = !!boothUrl;
     booth.setAttribute('data-booth-ready', ready ? '1' : '0');
     if (ready) {
-      booth.href = String(CFG.boothUrl).trim();
+      booth.href = boothUrl;
       booth.target = '_blank';
       booth.rel = 'noopener noreferrer';
       booth.removeAttribute('role');

@@ -30,6 +30,8 @@ window.INAGUN_I18N = {
     sns_x_aria: "X @iinagunn 열기 (새 창)",
     booth_aria: "BOOTH 스토어",
     booth_soon: "BOOTH 스토어는 현재 준비 중입니다.",
+    pf1_booth: "BOOTH에서 보기",
+    pf1_booth_aria: "BOOTH에서 Silver_fox 판매 페이지 열기 (새 창)",
 
     nav_l2d: "Live2D",
     nav_ill: "일러스트",
@@ -316,6 +318,8 @@ window.INAGUN_I18N = {
     sns_x_aria: "X @iinagunn を開く（新しいタブ）",
     booth_aria: "BOOTHストア",
     booth_soon: "BOOTHストアは現在準備中です。",
+    pf1_booth: "BOOTHで見る",
+    pf1_booth_aria: "BOOTHでSilver_fox販売ページを開く（新しいタブ）",
 
     nav_l2d: "Live2D",
     nav_ill: "イラスト",
@@ -602,6 +606,8 @@ window.INAGUN_I18N = {
     sns_x_aria: "Open X @iinagunn (new tab)",
     booth_aria: "BOOTH store",
     booth_soon: "BOOTH store is coming soon.",
+    pf1_booth: "View on BOOTH",
+    pf1_booth_aria: "Open the Silver_fox sales page on BOOTH (new tab)",
 
     nav_l2d: "Live2D",
     nav_ill: "Illustration",

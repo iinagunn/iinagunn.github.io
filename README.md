@@ -100,13 +100,15 @@ contact: {
   email: 'inagunng@gmail.com',
   x: '@iinagunn', xUrl: 'https://x.com/iinagunn',
   instagram: '@iinagunn', instagramUrl: 'https://www.instagram.com/iinagunn',
-  boothUrl: ''      // 비어 있으면 BOOTH 버튼이 "준비 중" 안내를 띄웁니다
+  boothUrl: 'https://inagun.booth.pm/items/9338512'   // 비어 있으면 BOOTH 버튼이 "준비 중" 안내를 띄웁니다
 }
 ```
 
-`boothUrl`에 주소를 넣으면(예: `https://iinagunn.booth.pm/`) BOOTH 버튼이 바로 그 링크를 새 탭으로 열고,
+`boothUrl`에 주소를 넣으면(예: `https://inagun.booth.pm/`) BOOTH 버튼이 바로 그 링크를 새 탭으로 열고,
 비어 있으면 클릭 시 `BOOTH 스토어는 현재 준비 중입니다.` 토스트가 뜹니다(언어별 자동 번역).
 토스트 문구는 `i18n.js`의 `booth_soon` 키입니다.
+이 주소 하나로 사이트의 BOOTH 링크 네 곳이 함께 바뀝니다 — 최상단 외부 링크 바 · 홈 `SNS · CHANNEL` ·
+포트폴리오 `Silver_fox` 포스터 아래 `BOOTH에서 보기` · 일러스트 준비 화면.
 
 ## 로컬에서 보기
 

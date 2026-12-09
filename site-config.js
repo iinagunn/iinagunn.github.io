@@ -13,8 +13,8 @@ window.INAGUN_CONFIG = {
     xUrl: 'https://x.com/iinagunn',
     instagram: '@iinagunn',
     instagramUrl: 'https://www.instagram.com/iinagunn',
-    boothUrl: '',        // BOOTH 스토어 주소. 채워 넣으면 버튼이 바로 그 링크로 열리고,
-                        // 비어 있으면 "BOOTH 스토어는 현재 준비 중입니다" 안내가 뜹니다.
+    boothUrl: 'https://inagun.booth.pm/items/9338512',   // BOOTH 판매 페이지(Silver_fox). 채워 넣으면 버튼이 바로 그 링크로 열리고,
+                                                        // 비어 있으면 "BOOTH 스토어는 현재 준비 중입니다" 안내가 뜹니다.
     artmugUrl: 'https://artmug.kr/index.php?channel=view&uid=51215',   // 아트머그 커미션 페이지
     artmug: '@iinagunn'
   },
