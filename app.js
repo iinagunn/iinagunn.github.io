@@ -763,16 +763,16 @@
   function buildSns() {
     var c = CFG.contact || {};
 
-    ['#sns-ig', '#home-ig', '#soon-ig', '#ext-ig'].forEach(function (sel) { extLink($(sel), c.instagramUrl); });
-    ['#sns-x', '#home-x', '#soon-x', '#ext-x'].forEach(function (sel) { extLink($(sel), c.xUrl); });
-    ['#ext-artmug', '#home-artmug', '#soon-artmug'].forEach(function (sel) { extLink($(sel), c.artmugUrl); });
+    ['#sns-ig', '#home-ig', '#ill-ig', '#ext-ig'].forEach(function (sel) { extLink($(sel), c.instagramUrl); });
+    ['#sns-x', '#home-x', '#ill-x', '#ext-x'].forEach(function (sel) { extLink($(sel), c.xUrl); });
+    ['#ext-artmug', '#home-artmug', '#ill-artmug'].forEach(function (sel) { extLink($(sel), c.artmugUrl); });
 
-    var mail = $('#soon-mail');
+    var mail = $('#ill-mail');
     if (mail && c.email) { mail.href = 'mailto:' + c.email; }
 
     /* BOOTH: contact.boothUrl 이 채워지면 바로 링크, 비어 있으면 준비 중 안내 */
     var boothUrl = String((c.boothUrl || CFG.boothUrl || '')).trim();
-    ['#ext-booth', '#pf-booth', '#soon-booth'].forEach(function (sel) { extLink($(sel), boothUrl); });
+    ['#ext-booth', '#pf-booth', '#ill-booth'].forEach(function (sel) { extLink($(sel), boothUrl); });
 
     var booth = $('#booth-link');
     if (!booth) { return; }
